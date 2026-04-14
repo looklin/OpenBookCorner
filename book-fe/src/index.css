@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-duo-green: #58cc02;
+  --color-duo-green-dark: #46a302;
+  --color-duo-blue: #1cb0f6;
+  --color-duo-blue-dark: #1899d6;
+  --color-duo-red: #ff4b4b;
+  --color-duo-red-dark: #ea2b2b;
+  --color-duo-yellow: #ffc800;
+  --color-duo-yellow-dark: #e5b400;
+  
+  --color-surface: #ffffff;
+  --color-surface-container: #f7f7f7;
+  --color-surface-container-high: #e5e5e5;
+  
+  --color-on-surface: #3c3c3c;
+  --color-on-surface-variant: #777777;
+  --color-outline: #e5e5e5;
+  --color-outline-variant: #afafaf;
+
+  --font-sans: "Nunito", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Nunito", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Nunito", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .btn-duo {
+    @apply relative inline-flex items-center justify-center font-bold uppercase tracking-wider rounded-2xl transition-all active:translate-y-1 active:border-b-0;
+  }
+  
+  .btn-duo-green {
+    @apply bg-duo-green text-white border-b-4 border-duo-green-dark hover:brightness-110 active:border-b-0 active:mt-1;
+  }
+
+  .btn-duo-blue {
+    @apply bg-duo-blue text-white border-b-4 border-duo-blue-dark hover:brightness-110 active:border-b-0 active:mt-1;
+  }
+
+  .btn-duo-outline {
+    @apply bg-white text-duo-blue border-2 border-b-4 border-outline hover:bg-surface-container active:border-b-2 active:mt-0.5;
+  }
+
+  .card-duo {
+    @apply bg-white rounded-2xl border-2 border-outline shadow-sm overflow-hidden;
+  }
+}
+
+body {
+  @apply bg-surface text-on-surface font-sans;
+}
+
+.dark body {
+  @apply bg-slate-900 text-slate-100;
+}
+
+.dark {
+  --color-surface: #111827;
+  --color-surface-container: #1f2937;
+  --color-surface-container-high: #374151;
+  --color-on-surface: #f3f4f6;
+  --color-on-surface-variant: #9ca3af;
+  --color-outline: #374151;
+  --color-outline-variant: #4b5563;
+}
